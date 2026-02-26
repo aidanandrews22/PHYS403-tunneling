@@ -1,4 +1,4 @@
-"""Plot average temperature (x) vs 2*delta = delta_l + delta_r (y)."""
+"""Plot average temperature (x) vs 2*delta = delta_l + delta_r (y).."""
 import json
 from pathlib import Path
 
