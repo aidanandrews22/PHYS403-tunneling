@@ -1,0 +1,106 @@
+{
+    "run3": {
+       "delta_l": 0.00125,
+       "delta_r": 0.00112
+    },
+    "run4": {
+        "delta_l": 0.0012,
+        "delta_r": 0.00129
+    },
+    "run5": {
+        "delta_l": 0.00117,
+        "delta_r": 0.00126
+    },
+    "run6": {
+        "delta_l": 0.00122,
+        "delta_r": 0.00129
+    },
+    "run7": {
+        "delta_l": 0.00121,
+        "delta_r": 0.00117
+    },
+    "run8": {
+        "delta_l": 0.0013,
+        "delta_r": 0.00146
+    },
+    "run9": {
+        "delta_l": 0.00133,
+        "delta_r": 0.00147
+    },
+    "run10": {
+        "delta_l": 0.00135,
+        "delta_r": 0.00151
+    },
+    "run11": {
+        "delta_l": 0.00131,
+        "delta_r": 0.0015
+    },
+    "run12": {
+        "delta_l": 0.00139,
+        "delta_r": 0.00148
+    },
+    "run13": {
+        "delta_l": 0.0014,
+        "delta_r": 0.00147
+    },
+    "run14": {
+        "delta_l": 0.00125,
+        "delta_r": 0.0013
+    },
+    "run15": {
+        "delta_l": 0.00119,
+        "delta_r": 0.00121
+    },
+    "run16": {
+        "delta_l": 0.00124,
+        "delta_r": 0.00124
+    },
+    "run17": {
+        "delta_l": 0.0012,
+        "delta_r": 0.00125
+    },
+    "run19": {
+        "delta_l": 0.00104,
+        "delta_r": 0.00108
+    },
+    "run20": {
+        "delta_l": 9.74E-04,
+        "delta_r": 9.74E-04
+    },
+    "run21": {
+        "delta_l": 8.18E-04,
+        "delta_r": 9.77E-04
+    },
+    "run22": {
+        "delta_l": 7.25E-04,
+        "delta_r": 8.87E-04
+    },
+    "run23": {
+        "delta_l": 2.65E-04,
+        "delta_r": 2.68E-04
+    },
+    "run24": {
+        "delta_l": 3.41E-04,
+        "delta_r": 3.48E-04
+    },
+    "run27": {
+        "delta_l": 7.54E-04,
+        "delta_r": 9.04E-04
+    },
+    "run28": {
+        "delta_l": 6.653E-04,
+        "delta_r": 8.53E-04
+    },
+    "run29": {
+        "delta_l": 2.54E-04,
+        "delta_r": 3.48E-04
+    },
+    "run30": {
+        "delta_l": 0.0013,
+        "delta_r": 0.00128
+    },
+    "run31": {
+        "delta_l": 5.23E-04,
+        "delta_r": 4.80E-04
+    }
+}
